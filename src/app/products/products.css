@@ -1,0 +1,42 @@
+.products {
+  margin-top: 2.5rem;
+}
+
+.filter {
+  display: inline-block;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #f4f4f4;
+}
+
+.badge {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  background: #d9f2e0;
+  color: #14532d;
+}
+
+.badge.out {
+  background: #fde2e2;
+  color: #7f1d1d;
+}
+
+.error {
+  color: #b00020;
+}

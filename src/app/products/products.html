@@ -1,0 +1,45 @@
+<section class="products">
+  <h2 id="productsLabel">Products</h2>
+
+  <label class="filter">
+    <input
+      type="checkbox"
+      [checked]="inStockOnly()"
+      (change)="toggleInStock($any($event.target).checked)"
+    />
+    In stock only
+  </label>
+
+  @if (loading()) {
+    <p><em>Loading products...</em></p>
+  } @else if (error()) {
+    <p class="error">{{ error() }}</p>
+  } @else if (products().length === 0) {
+    <p>No products found.</p>
+  } @else {
+    <table aria-labelledby="productsLabel">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (product of products(); track product.id) {
+          <tr>
+            <td>{{ product.name }}</td>
+            <td>{{ product.category }}</td>
+            <td>{{ product.price | currency }}</td>
+            <td>
+              <span class="badge" [class.out]="!product.inStock">
+                {{ product.inStock ? 'In stock' : 'Out of stock' }}
+              </span>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</section>

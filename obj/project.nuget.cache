@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "XiEfsZzlne0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\anike\\Downloads\\AngularApp1\\AngularApp1\\AngularApp1.Server\\AngularApp1.Server.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anike\\.nuget\\packages\\microsoft.aspnetcore.spaproxy\\10.0.16\\microsoft.aspnetcore.spaproxy.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Where the Angular project lives, and how the SPA proxy should start it in Development -->
+    <SpaRoot>..\angularapp1.client</SpaRoot>
+    <SpaProxyLaunchCommand>npm start</SpaProxyLaunchCommand>
+    <SpaProxyServerUrl>https://localhost:4200</SpaProxyServerUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Starts "npm start" for you and redirects the browser to the Angular dev server -->
+    <PackageReference Include="Microsoft.AspNetCore.SpaProxy" Version="10.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Makes Visual Studio build/run the Angular project together with the server -->
+    <ProjectReference Include="..\angularapp1.client\angularapp1.client.esproj">
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
+
+</Project>
